@@ -1,0 +1,433 @@
+# ====== Medical FAQs ======
+
+blurred vision: This can occur due to eye strain, diabetes, or neurological conditions.
+frequent urination: Common in diabetes, UTIs, or overactive bladder.
+cold hands and feet: May be due to poor circulation or hypothyroidism.
+shortness of breath: Could be a sign of asthma, heart failure, or anxiety.
+acid reflux: Happens when stomach acid moves up the esophagus, causing heartburn.
+numbness in legs: Possible causes include nerve compression or diabetes.
+swollen ankles: May result from kidney, liver, or heart issues.
+itchy skin: Can be due to dryness, allergies, or liver problems.
+hot flashes: Often linked to hormonal changes, especially in menopause.
+jaw pain: Might be related to dental issues, TMJ, or even heart attack symptoms.
+dizziness: Dizziness could be due to low blood pressure, dehydration, or inner ear issues.
+muscle cramps: Often caused by dehydration or electrolyte imbalance. Stretching and hydration help.
+loss of smell: This may occur due to infections, sinus issues, or neurological causes.
+hoarseness: Persistent hoarseness may indicate a throat infection or vocal cord problem.
+nosebleeds: Usually harmless but can be due to dry climate, hypertension, or nasal trauma.
+chronic cough: A cough lasting more than 8 weeks should be evaluated for asthma or GERD.
+hand tremors: Shaking hands may be due to anxiety, Parkinson’s, or caffeine overuse.
+difficulty swallowing: Could signal esophageal issues or neurological disorders.
+yellowing of eyes: Indicates jaundice, often linked to liver problems.
+fatigue: Fatigue can result from anemia, thyroid imbalance, or chronic stress.
+acidity: Acidity can cause heartburn and discomfort. Avoid spicy foods and eat smaller meals.
+cold hands: Cold hands may indicate poor circulation or a thyroid issue.
+blurred vision: Blurred vision could be caused by eye strain, diabetes, or neurological issues. Get an eye exam.
+joint pain: Joint pain may result from arthritis or inflammation. Consult an orthopedic doctor.
+dry mouth: Dry mouth may be due to dehydration or certain medications.
+frequent urination: This could be a symptom of diabetes or a urinary infection.
+itchy skin: Itching can result from allergies, skin conditions, or internal illness.
+night sweats: Night sweats may be caused by infections or hormonal changes. Seek evaluation.
+palpitations: Irregular heartbeats can be caused by stress, caffeine, or cardiac conditions.
+loss of appetite: A loss of appetite could indicate stress, infection, or digestive issues.
+chest pain: Chest pain can be a sign of a heart problem. Please seek medical attention immediately.
+shortness of breath: Shortness of breath may indicate a respiratory or cardiac issue. Consult a doctor urgently.
+sore throat: It could be a common cold or viral throat infection.
+fever: Fever is a common symptom of infection. Monitor your temperature and consult a doctor if it persists.
+diabetes: Diabetes management includes regular monitoring, medication, and a healthy lifestyle.
+hypertension: Hypertension can be managed with medication, diet, and exercise. Regular checkups are important.
+covid: If you suspect COVID-19, isolate and get tested. Follow local health guidelines.
+back pain: Back pain can result from muscle strain or spinal problems. Seek medical advice if persistent.
+sore throat: Sore throat is often caused by viral or bacterial infection. Stay hydrated and rest.
+headache: Headaches can be caused by tension, dehydration, or migraines. Consult if severe.
+cough: Coughing can be a symptom of infection or allergy. Monitor duration and severity.
+dizziness: Dizziness may indicate dehydration, low blood pressure, or neurological issues. Consult a doctor.
+nausea: Nausea can result from infections, food poisoning, or medication side effects.
+stomach pain: Stomach pain has many causes; seek emergency care if severe or persistent.
+fatigue: Fatigue can be caused by many factors including infections, anemia, or chronic disease.
+allergy: Allergic reactions vary; avoid known allergens and seek emergency care for severe reactions.
+flu: Flu symptoms include fever, cough, and body aches. Rest and hydration are recommended.
+infection: Infections require appropriate treatment; antibiotics if bacterial.
+migraine: Migraines cause severe headaches, often with nausea and sensitivity to light.
+anxiety: Anxiety disorders may cause nervousness, increased heart rate, and sweating.
+depression: Depression symptoms include persistent sadness, loss of interest, and fatigue.
+vomiting: Vomiting can be due to infections, motion sickness, or gastrointestinal disorders.
+rash: Skin rashes may result from allergies, infections, or autoimmune disorders.
+chills: Chills are often associated with fever and infections.
+blurred vision: This could be due to eye strain, diabetes, or neurological issues.
+palpitations: Irregular or rapid heartbeat can be a symptom of anxiety or cardiac problems.
+constipation: Constipation may be caused by diet, dehydration, or bowel disorders.
+diarrhea: Diarrhea is usually due to infection or food intolerance.
+joint pain: Joint pain may be caused by arthritis, injury, or infection.
+burning urination: It could be a symptom of urinary tract infection (UTI).
+sleep problems: Sleep disturbances may arise from stress, anxiety, or medical conditions.
+weight loss: Unintentional weight loss may indicate chronic illness or infection.
+frequent urination: Could be due to diabetes, UTI, or prostate issues.
+dry mouth: Often linked to dehydration, medications, or medical conditions.
+swelling: Swelling may indicate inflammation, fluid retention, or injury.
+asthma: Asthma is a chronic respiratory condition that causes wheezing and shortness of breath. Use inhalers as prescribed.
+bronchitis: Bronchitis causes persistent cough and mucus production. Rest and medications help manage symptoms.
+urinary infection: UTIs cause painful urination and frequent urge. Antibiotics are usually required.
+constipation: Constipation can result from poor diet or dehydration. Increase fiber intake and fluids.
+diarrhea: Diarrhea may be caused by infections or food intolerance. Stay hydrated and use ORS.
+eczema: Eczema is a skin condition causing dryness and itching. Use moisturizers and prescribed creams.
+sinusitis: Sinusitis causes facial pain and nasal congestion. Steam inhalation and medication may help.
+obesity: Obesity increases risk for multiple diseases. Lifestyle changes and monitoring are important.
+arthritis: Arthritis causes joint pain and stiffness. Anti-inflammatory drugs and physiotherapy help.
+jaundice: Jaundice indicates liver issues. Yellowing of eyes/skin is common. Consult doctor immediately.
+thyroid: Thyroid disorders affect metabolism. Blood tests and regular medication needed.
+anemia: Anemia leads to fatigue and weakness. Iron-rich diet and supplements recommended.
+stroke: Stroke symptoms include numbness, confusion, and difficulty speaking. Seek emergency care.
+gallstones: Gallstones can cause upper abdominal pain. Surgical removal might be required.
+hepatitis: Hepatitis affects the liver. Types A-E exist; vaccination and hygiene are preventive.
+
+
+# ====== Policy FAQs ======
+
+dental coverage: Basic dental care is usually excluded unless due to accidents.
+pre-authorization: Many policies require prior approval before major procedures.
+rehabilitation expenses: Post-hospitalization therapy may be covered in comprehensive plans.
+second opinion coverage: Some plans allow free second opinions for major illnesses.
+organ donor coverage: Expenses related to organ donation may be covered for the recipient.
+alternate therapy: Some insurers cover Ayurveda, Homeopathy, or Unani under AYUSH.
+international treatment: Only global coverage plans cover treatment abroad.
+pre-existing illness: Conditions existing before the policy are usually excluded initially.
+home care coverage: Modern plans may cover in-home doctor visits and nursing care.
+policy portability: You can switch insurance providers without losing benefits.
+maternity waiting period: Most maternity covers come with a 9–24 month waiting period.
+mental health coverage: Recent IRDAI guidelines mandate inclusion of mental illness in policies.
+no-claim bonus: If you don’t claim during a year, you may get increased coverage next year.
+OPD coverage: Some policies reimburse outpatient consultations, but this is usually optional.
+ambulance charges: Policies often reimburse emergency ambulance services up to a limit.
+cashless hospitalization: Partner hospitals offer cashless treatment under network coverage.
+policy renewal grace: You typically have a 15–30 day grace period to renew without penalty.
+smoking impact: Smokers may have higher premiums or exclusions based on risk.
+cosmetic surgery: Generally excluded unless caused by accidents or burns.
+travel coverage: Some health policies include travel insurance or emergency evacuation.
+alternative medicine: Some policies cover AYUSH (Ayurveda, Yoga, Unani, Siddha, Homeopathy) treatments.
+rehabilitation: Rehabilitation services post major surgeries may be partially covered.
+organ transplant: Coverage depends on the policy; usually includes donor expenses too.
+second opinion: Many insurers now cover the cost of a second medical opinion.
+health check camps: Few policies reimburse for preventive health check-up camps.
+daycare procedures: Certain short-term procedures like cataract removal are covered without hospitalization.
+telemedicine: Some policies now support teleconsultation reimbursement.
+prosthetics: Prosthetic limbs may be covered after accident or surgery under specific plans.
+room rent limit: Policies may restrict daily hospital room rent under certain categories.
+policy portability: You can shift insurers without losing continuity benefits, subject to conditions.
+knee surgery: Yes, knee surgery is covered under the policy.
+dental: Dental procedures are not covered under most standard health insurance policies.
+eye surgery: Eye surgery is covered if medically necessary, per policy terms.
+hospitalization: Hospitalization due to illness or accident is covered. Check your policy for details.
+pre-existing: Pre-existing conditions may have a waiting period; review your policy.
+physiotherapy: Physiotherapy is covered under outpatient benefits, subject to limits.
+maternity: Maternity expenses are covered after a waiting period of 9 months.
+covid treatment: COVID-19 treatment is covered as per government and insurer guidelines.
+emergency care: Emergency medical care is covered in all standard health policies.
+vaccination: Vaccination coverage varies by policy; many exclude routine vaccines.
+mental health: Some policies cover mental health consultations and treatments.
+ambulance: Ambulance services are covered up to specified limits.
+outpatient: Outpatient consultations and tests may or may not be covered, check your plan.
+prescriptions: Prescription medicines are covered under most policies with co-payments.
+annual checkup: Annual health checkups may be covered once per policy year.
+critical illness: Critical illness riders cover specific diseases like cancer, heart attack.
+policy renewal: Policies require yearly renewal; check for changes in terms or premiums.
+claim process: Claims require documentation and approval; follow insurer’s guidelines.
+waiting period: Waiting periods apply for certain treatments and pre-existing conditions.
+network hospitals: Coverage is higher if treated in network hospitals.
+cashless treatment: Cashless facility available at network hospitals upon pre-authorization.
+teleconsultation: Many policies now cover online doctor consultations post-COVID.
+rehabilitation: Post-surgical rehabilitation may be partially covered.
+organ transplant: Some comprehensive plans cover major organ transplant procedures.
+ICU charges: ICU costs are usually covered but may have a daily cap.
+room rent limit: Most policies impose room rent limits; exceeding them reduces claim benefits.
+second opinion: Some insurers provide coverage for second medical opinions.
+health check package: Select plans include annual preventive health packages.
+bariatric surgery: Covered only if medically necessary and certified by a specialist.
+alternative medicine: AYUSH treatments are covered by certain insurers.
+cosmetic surgery: Not covered unless required due to accidents or illness.
+daycare procedures: Policies now cover many procedures not requiring 24h admission.
+policy portability: You can switch your policy to another insurer without losing benefits.
+renewal grace period: Policies can be renewed within a specified grace period without penalty.
+dependent coverage: Many plans allow spouse, children, and even parents to be covered.
+premium waiver: Some policies offer premium waiver on diagnosis of critical illness.
+room category: The type of room (general/semi-private/private) affects your coverage.
+cancer treatment: Covered under critical illness or comprehensive health plans.
+blood tests: Coverage may be included under outpatient or diagnostic benefits.
+hospital cash: Some plans offer daily hospital cash allowance during admission.
+lifetime renewability: Ensure your policy offers lifelong renewal without age bar.
+laser therapy: Laser therapy may be covered depending on condition and insurer.
+organ transplant: Covered under specific critical illness plans; requires documentation and approvals.
+teleconsultation: Many policies now cover online doctor consultations due to digital healthcare evolution.
+rehabilitation: Rehabilitation after major surgery or stroke is partially covered under extended benefits.
+blood tests: Routine blood tests are usually not covered unless part of diagnostic packages.
+X-ray: X-rays are covered if advised by a certified doctor as part of treatment.
+CT scan: Covered if medically necessary and pre-approved.
+MRI: MRI scans are covered under diagnostic benefits when prescribed by a doctor.
+home care: Some policies allow limited home treatment coverage for post-discharge or minor illnesses.
+second opinion: Certain premium plans cover second medical opinion from specialists.
+infertility treatment: Usually excluded from standard policies unless covered under special riders.
+cosmetic surgery: Not covered unless due to accident or reconstructive requirement.
+dental braces: Orthodontic treatments are usually not covered.
+prosthetics: Artificial limbs may be covered under disability coverage.
+blood transfusion: Covered when medically necessary during hospitalization.
+
+# ====== Symptom Details ======
+
+blurred vision:
+  cause: Eye strain, diabetes, migraines, nerve damage.
+  treatment: Eye exams, sugar level checks, screen breaks.
+  suggestion: If sudden, consult immediately — could be serious.
+
+frequent urination:
+  cause: Diabetes, infections, diuretics, prostate issues.
+  treatment: Urine analysis, blood sugar tests.
+  suggestion: Stay hydrated and consult if it disrupts sleep.
+
+cold hands and feet:
+  cause: Poor circulation, anemia, hypothyroidism.
+  treatment: Blood tests, thyroid panel.
+  suggestion: Wear warm clothes and monitor symptoms.
+
+shortness of breath:
+  cause: Asthma, heart/lung disease, anxiety.
+  treatment: Depends on underlying condition — inhalers, oxygen, or ECG.
+  suggestion: Avoid strenuous activity until diagnosed.
+
+numbness in legs:
+  cause: Sciatica, diabetes, B12 deficiency.
+  treatment: Neuro exams, supplements, imaging tests.
+  suggestion: Seek medical help if numbness is persistent.
+
+dizziness:
+  cause: Inner ear issues, low BP, dehydration.
+  treatment: Rehydration, balance therapy, medication.
+  suggestion: Avoid sudden position changes and hydrate well.
+
+loss of smell:
+  cause: Viral infections, sinusitis, neurological issues.
+  treatment: Nasal sprays, anti-inflammatory meds, tests for COVID-19.
+  suggestion: Seek help if it persists more than 2 weeks.
+
+chronic cough:
+  cause: Allergies, GERD, asthma.
+  treatment: Depends on cause; inhalers or antacids may help.
+  suggestion: Avoid triggers like dust, smoke, or spicy food.
+
+muscle cramps:
+  cause: Electrolyte imbalance, overuse, dehydration.
+  treatment: Hydration, gentle stretching, potassium-rich foods.
+  suggestion: Warm up before exercise and stay hydrated.
+
+hand tremors:
+  cause: Anxiety, neurological disorders, caffeine.
+  treatment: Reduce stimulants, consult neurologist.
+  suggestion: Keep a symptom log and note if tremors worsen.
+
+difficulty swallowing:
+  cause: Throat infections, esophageal issues.
+  treatment: Endoscopy may be required for diagnosis.
+  suggestion: Avoid dry or large food chunks, seek immediate medical advice if choking.
+
+acidity:
+  cause: Excess stomach acid, poor diet, or stress.
+  treatment: Antacids, dietary changes, avoiding spicy foods.
+  suggestion: Eat smaller meals and avoid lying down right after eating.
+
+joint pain:
+  cause: Arthritis, injury, or infection.
+  treatment: Anti-inflammatory medication, physical therapy.
+  suggestion: See a specialist if pain lasts more than a week.
+
+blurred vision:
+  cause: Eye strain, diabetes, neurological conditions.
+  treatment: Eye check-up, glucose control if diabetic.
+  suggestion: Avoid screens for long hours and visit an ophthalmologist.
+
+frequent urination:
+  cause: Diabetes, UTI, overactive bladder.
+  treatment: Based on underlying cause.
+  suggestion: Track fluid intake and see a doctor for urine tests.
+
+night sweats:
+  cause: Hormonal changes, infections, certain medications.
+  treatment: Depends on cause; may need blood tests or imaging.
+  suggestion: Note associated symptoms like weight loss or fever.
+
+itchy skin:
+  cause: Allergies, eczema, liver or kidney problems.
+  treatment: Moisturizers, antihistamines.
+  suggestion: Avoid scratching; consult if rash or redness appears.
+
+chest pain:
+  cause: Possible heart problem, muscle strain, or acid reflux.
+  treatment: Immediate emergency medical attention required.
+  suggestion: Do not ignore chest pain; visit hospital immediately.
+
+fever:
+  cause: Usually infection, viral or bacterial.
+  treatment: Rest, fluids, antipyretics like paracetamol.
+  suggestion: Monitor temperature; consult doctor if fever persists > 3 days.
+
+headache:
+  cause: Tension, dehydration, migraine, or other neurological issues.
+  treatment: Rest, hydration, pain relief medicines.
+  suggestion: Consult doctor if headache is severe, frequent, or accompanied by other symptoms.
+
+cough:
+  cause: Respiratory infection, allergy, asthma.
+  treatment: Stay hydrated, cough syrup, inhalers if prescribed.
+  suggestion: Seek medical advice if cough lasts more than 2 weeks or worsens.
+
+dizziness:
+  cause: Dehydration, low blood pressure, anemia, neurological problems.
+  treatment: Hydration, lie down, medical evaluation.
+  suggestion: Avoid driving or operating machinery until diagnosed.
+
+nausea:
+  cause: Food poisoning, infections, medication side effects.
+  treatment: Hydration, antiemetics as prescribed.
+  suggestion: Consult if nausea persists or is severe.
+
+stomach pain:
+  cause: Indigestion, ulcers, infections, appendicitis.
+  treatment: Depends on cause; seek emergency care if severe or sudden onset.
+  suggestion: Do not ignore severe abdominal pain.
+
+fatigue:
+  cause: Infections, anemia, sleep disorders, chronic diseases.
+  treatment: Rest, nutrition, medical evaluation.
+  suggestion: See doctor if fatigue is prolonged or worsening.
+
+sore throat:
+  cause: Viral or bacterial infections.
+  treatment: Gargle warm salt water, rest.
+  suggestion: Consult doctor if lasts >1 week or with high fever.
+
+back pain:
+  cause: Muscle strain, spinal problems.
+  treatment: Rest, physical therapy, pain relief.
+  suggestion: Consult if pain persists or worsens.
+
+allergy:
+  cause: Immune reaction to allergens.
+  treatment: Avoid allergens, antihistamines, emergency care if severe.
+  suggestion: Know your allergens and carry emergency meds if needed.
+
+migraine:
+  cause: Neurological condition causing headaches.
+  treatment: Pain relievers, rest, avoid triggers.
+  suggestion: Consult neurologist if frequent or severe.
+
+anxiety:
+  cause: Psychological stress and disorders.
+  treatment: Counseling, medications.
+  suggestion: Seek mental health professional support.
+
+depression:
+  cause: Chemical imbalances, life events.
+  treatment: Therapy, medications.
+  suggestion: Reach out for professional help.
+
+covid:
+  cause: SARS-CoV-2 virus infection.
+  treatment: Isolation, symptomatic treatment, hospitalization if severe.
+  suggestion: Follow government health guidelines and seek care if breathing difficulty.
+
+vomiting:
+  cause: Gastroenteritis, food poisoning, motion sickness.
+  treatment: Antiemetics, fluid intake.
+  suggestion: If persistent or with blood, seek emergency care.
+
+rash:
+  cause: Allergies, infections, autoimmune conditions.
+  treatment: Antihistamines, topical ointments.
+  suggestion: If spreading or painful, consult dermatologist.
+
+palpitations:
+  cause: Anxiety, arrhythmia, caffeine, thyroid issues.
+  treatment: Calm environment, ECG evaluation.
+  suggestion: Seek immediate care if accompanied by chest pain or fainting.
+
+blurred vision:
+  cause: Refractive error, diabetes, hypertension.
+  treatment: Eye exam, control blood sugar or BP.
+  suggestion: Sudden onset needs urgent ophthalmologic review.
+
+frequent urination:
+  cause: Diabetes, UTI, diuretics, prostate issues.
+  treatment: Treat underlying cause.
+  suggestion: Get urine test and blood sugar check.
+
+constipation:
+  cause: Low fiber diet, dehydration, IBS.
+  treatment: Increase fluids, fiber intake, mild laxatives.
+  suggestion: Avoid excessive straining; consult if chronic.
+
+dry mouth:
+  cause: Dehydration, diabetes, medications.
+  treatment: Sip water regularly, saliva substitutes.
+  suggestion: Mention it to your doctor during health checkup.
+
+joint pain:
+  cause: Arthritis, injury, infection.
+  treatment: Rest, pain relief, physical therapy.
+  suggestion: Seek evaluation if joints are red, swollen, or stiff.
+
+burning urination:
+  cause: Urinary tract infection.
+  treatment: Antibiotics, hydration.
+  suggestion: Avoid delaying treatment to prevent kidney infection.
+
+sleep problems:
+  cause: Stress, anxiety, poor sleep hygiene.
+  treatment: Sleep routine, avoid screens before bed.
+  suggestion: Persistent insomnia should be evaluated for mental health or neurological issues.
+
+asthma:
+  cause: Chronic inflammation of airways.
+  treatment: Inhaled corticosteroids and bronchodilators.
+  suggestion: Avoid triggers like dust and smoke; carry rescue inhaler.
+
+urinary infection:
+  cause: Bacterial infection of urinary tract.
+  treatment: Antibiotics and increased fluid intake.
+  suggestion: Do not ignore pain or burning while urinating.
+
+eczema:
+  cause: Allergies, stress, or environmental irritants.
+  treatment: Moisturizers, corticosteroid creams.
+  suggestion: Avoid harsh soaps and allergens.
+
+stroke:
+  cause: Blocked or ruptured blood vessels in the brain.
+  treatment: Emergency thrombolytics or surgery.
+  suggestion: Act FAST (Face droop, Arm weakness, Speech slurred, Time to call 911).
+
+jaundice:
+  cause: Liver dysfunction or bile duct obstruction.
+  treatment: Depends on underlying cause.
+  suggestion: Get liver function tests and avoid alcohol.
+
+obesity:
+  cause: Poor diet, sedentary lifestyle, hormonal imbalance.
+  treatment: Calorie control, physical activity, medical advice.
+  suggestion: Long-term weight management is key to prevent comorbidities.
+
+thyroid:
+  cause: Hyper or hypothyroidism.
+  treatment: Hormone replacement or suppression.
+  suggestion: Regular thyroid function tests are essential.
+
+anemia:
+  cause: Iron, vitamin B12, or folate deficiency.
+  treatment: Supplements, iron-rich diet.
+  suggestion: Include leafy greens, red meat, and fortified cereals.
+
+constipation:
+  cause: Poor diet, lack of fiber, dehydration.
+  treatment: Laxatives, increased fiber/water.
+  suggestion: Avoid excessive use of laxatives.
+
+---
+
+# End of dataset
